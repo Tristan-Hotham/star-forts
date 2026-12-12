@@ -9,7 +9,7 @@ readme = f"""# The star fort belt: how the bastion spread around the world
 Every star fort (bastion fort, trace italienne) I could find in open data, {c['main']:,} in {c['countries']} countries, drawn on The Inked World's hand-inked basemap: {c['outlines']:,} by their real outlines from OpenStreetMap, the rest as pen-drawn stars, with a decade slider from 1480 to today, the source of every date, sizes from the outlines, and an honest count of how few can be dated.
 
 Interactive page: {PAGE}
-Paper: https://doi.org/{{10.5281/zenodo.24043680}}
+Paper: https://doi.org/{{10.5281/zenodo.24043679}}
 Blog post: {{https://blog.tristanhotham.com/2026/10/31/star-forts/}}
 Code and data: {REPO}
 
@@ -76,7 +76,7 @@ python3 code/07_release.py      # blog post, Zenodo files
 
 ## Citation
 
-Hotham, T. (2026) The star fort belt: how the bastion spread around the world. Zenodo. https://doi.org/{{10.5281/zenodo.24043680}}
+Hotham, T. (2026) The star fort belt: how the bastion spread around the world. Zenodo. https://doi.org/{{10.5281/zenodo.24043679}}
 
 Dr Tristan Hotham, Independent researcher. ORCID 0000-0003-4931-9349.
 
@@ -113,7 +113,7 @@ Sources: OpenStreetMap contributors (ODbL) for the outlines, names and start dat
 Tools: Python (shapely, pandas, scipy, matplotlib); MapLibre for the interactive map.
 
 Interactive version: {PAGE}
-Paper: https://doi.org/{{10.5281/zenodo.24043680}}
+Paper: https://doi.org/{{10.5281/zenodo.24043679}}
 Blog post: {{https://blog.tristanhotham.com/2026/10/31/star-forts/}}
 """
 open(os.path.join(ROOT, "reddit", "post.md"), "w", encoding="utf-8").write(post)

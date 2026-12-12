@@ -3,7 +3,7 @@
 Every star fort (bastion fort, trace italienne) I could find in open data, 1,307 in 80 countries, drawn on The Inked World's hand-inked basemap: 769 by their real outlines from OpenStreetMap, the rest as pen-drawn stars, with a decade slider from 1480 to today, the source of every date, sizes from the outlines, and an honest count of how few can be dated.
 
 Interactive page: https://maps.tristanhotham.com/star-forts/
-Paper: https://doi.org/10.5281/zenodo.24043680
+Paper: https://doi.org/10.5281/zenodo.24043679
 Blog post: https://blog.tristanhotham.com/2026/10/31/star-forts/
 Code and data: https://github.com/Tristan-Hotham/star-forts
 
@@ -70,7 +70,7 @@ python3 code/07_release.py      # blog post, Zenodo files
 
 ## Citation
 
-Hotham, T. (2026) The star fort belt: how the bastion spread around the world. Zenodo. https://doi.org/10.5281/zenodo.24043680
+Hotham, T. (2026) The star fort belt: how the bastion spread around the world. Zenodo. https://doi.org/10.5281/zenodo.24043679
 
 Dr Tristan Hotham, Independent researcher. ORCID 0000-0003-4931-9349.
 

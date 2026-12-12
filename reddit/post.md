@@ -13,5 +13,5 @@ Sources: OpenStreetMap contributors (ODbL) for the outlines, names and start dat
 Tools: Python (shapely, pandas, scipy, matplotlib); MapLibre for the interactive map.
 
 Interactive version: https://maps.tristanhotham.com/star-forts/
-Paper: https://doi.org/10.5281/zenodo.24043680
+Paper: https://doi.org/10.5281/zenodo.24043679
 Blog post: https://blog.tristanhotham.com/2026/10/31/star-forts/

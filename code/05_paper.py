@@ -1,5 +1,5 @@
 """Step 5: the paper. Fills code/paper_template.tex from data/results.json, adds tables, compiles with xelatex.
-Output: release/paper/<NAME>.pdf and .tex beside the f_*.png figures. The DOI stays as a 10.5281/zenodo.24043680 placeholder."""
+Output: release/paper/<NAME>.pdf and .tex beside the f_*.png figures. The DOI stays as a 10.5281/zenodo.24043679 placeholder."""
 import csv, subprocess, shutil
 from common import *
 
